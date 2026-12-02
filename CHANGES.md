@@ -4,7 +4,7 @@ moodle-tool_directsso
 Changes
 -------
 
-### Unreleased
+### v5.3-r1
 
 * 2026-12-02 - Upgrade: Adopt changes from MDL-87545 in the automated tests and document that the site home target requires the Moodle core setting 'Enable Home' to be enabled.
 * 2026-12-02 - Make codechecker happy again
