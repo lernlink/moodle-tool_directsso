@@ -40,6 +40,9 @@ Feature: Using the admin tool Direct SSO
 
   Scenario Outline: Login as user using Direct SSO with frontpage wantspage
     Given the following config values are set as admin:
+      | name         | value |
+      | enablemyhome | 1     |
+    And the following config values are set as admin:
       | name              | value       | plugin         |
       | allowedauths      | <auth>      | tool_directsso |
       | allowedwantspages | <wantspage> | tool_directsso |
@@ -54,6 +57,20 @@ Feature: Using the admin tool Direct SSO
       | oauth2 | dashboard,frontpage | should          | should not      |
       |        | frontpage           | should not      | should          |
       | oauth2 |                     | should not      | should          |
+
+  Scenario: Login as user using Direct SSO with frontpage wantspage, but with the site home being disabled in Moodle core (Countercheck)
+    Given the following config values are set as admin:
+      | name         | value |
+      | enablemyhome | 0     |
+    And the following config values are set as admin:
+      | name              | value     | plugin         |
+      | allowedauths      | oauth2    | tool_directsso |
+      | allowedwantspages | frontpage | tool_directsso |
+    And I open the Direct SSO entrypoint URL with OAuth2 auth method and frontpage wantspage
+    Then I should not see "Available courses"
+    And I should see "Welcome, John"
+    And I should see "You are logged in as"
+    And I should not see "Log in to Acceptance test site"
 
   Scenario Outline: Login as user using Direct SSO with course wantspage
     Given the following config values are set as admin:

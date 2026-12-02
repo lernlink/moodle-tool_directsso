@@ -50,6 +50,8 @@ With this setting, you control if an auth method can be used with the direct SSO
 
 With this setting, you control to where the user can be redirected by the direct SSO entrypoint. Please note that the user can only be redirected to selected pages and not to arbitrary URLs within Moodle.
 
+Please note as well that the site home target only works if the Moodle core setting "Enable Home" (on Site administration -> Appearance -> Navigation) is enabled. This setting is disabled by default on sites which were newly installed with Moodle 5.2 or later. If it is disabled, Moodle will redirect the user to the configured "Start page for users" after the SSO login instead.
+
 ### Usable URLs
 
 On the same page, you find a list of usable URLs which you can use to link to Moodle.

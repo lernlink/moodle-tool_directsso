@@ -6,6 +6,7 @@ Changes
 
 ### Unreleased
 
+* 2026-12-02 - Upgrade: Adopt changes from MDL-87545 in the automated tests and document that the site home target requires the Moodle core setting 'Enable Home' to be enabled.
 * 2026-12-02 - Make codechecker happy again
 * 2026-12-02 - Cleanup: Do not mention the Classic theme in README.md anymore as it was removed from Moodle core in Moodle 5.3.
 * 2026-12-02 - Cleanup: Adopt the new Moodle Marketplace URL in README.md

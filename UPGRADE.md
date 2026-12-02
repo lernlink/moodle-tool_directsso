@@ -16,6 +16,7 @@ Upstream changes
 
 * This plugin does not inherit or copy anything from upstream sources.
 * However, as it redirects especially to the auth_oauth2 auth plugin, you should have a look if anything important has changed within /auth/oauth2/login.php in Moodle core.
+* The same holds true for the pages the user is redirected to after the SSO login. Especially have a look at the homepage routing in /index.php in Moodle core, as the site home can be disabled by the admin since Moodle 5.2 (see MDL-87545).
 
 
 Automated tests
