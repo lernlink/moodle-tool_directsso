@@ -6,6 +6,7 @@ Changes
 
 ### Unreleased
 
+* 2026-12-02 - Cleanup: Do not mention the Classic theme in README.md anymore as it was removed from Moodle core in Moodle 5.3.
 * 2026-12-02 - Cleanup: Adopt the new Moodle Marketplace URL in README.md
 * 2026-12-02 - Prepare compatibility for Moodle 5.3.
 

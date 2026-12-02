@@ -40,3 +40,4 @@ Visual checks
 -------------
 
 * There aren't any additional visual checks in the Moodle GUI needed to upgrade this plugin.
+* The plugin does not ship any CSS, templates or inline colours. Its only GUI is the admin settings page which is rendered with Moodle core widgets, so it follows the light and dark colour modes of the Boost theme (Moodle 5.3+) without any further ado.
